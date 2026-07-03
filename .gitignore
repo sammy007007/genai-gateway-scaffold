@@ -1,0 +1,14 @@
+
+# Ignoring all 
+*
+
+# for internal use to selectively push specific files 
+!.gitignore
+!env.example
+!requirements.txt
+!apps/
+!recipes/
+!apps/*.py
+!recipes/*.py
+!README.md
+
